@@ -1,0 +1,148 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #ffe6f2;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 15px;
+}
+
+.title {
+    font-size: 38px;
+    font-weight: 700;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 340px;
+    padding: 14px;
+    font-size: 17px;
+    border-radius: 30px;
+    border: 2px solid #ff4da6;
+    outline: none;
+}
+
+.search-box input:focus {
+    box-shadow: 0 0 8px rgba(255, 105, 180, .6);
+}
+
+.search-box button {
+    background: #ff4da6;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-box button:hover {
+    background: #d63384;
+}
+.suggestions {
+    position: absolute;
+    top: 50px;
+    width: 340px;
+    background: white;
+    border: 1px solid #ff99c8;
+    border-radius: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    overflow: hidden;
+    max-height: 180px;
+    overflow-y: auto;
+    z-index: 99;
+}
+.suggestions li {
+    padding: 10px;
+    cursor: pointer;
+}
+.suggestions li:hover {
+    background: #ff99c8;
+    color: white;
+}
+.actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+.actions button {
+    background: #ff4da6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.actions button:hover {
+    background: #d63384;
+}
+.fav-title {
+    margin-top: 5px;
+    font-size: 22px;
+    color: #d63384;
+}
+
+.favorites {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.favorites button {
+    background: white;
+    border: 2px solid #ff4da6;
+    color: #b30059;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 15px;
+}
+.currentWeather, .forecast {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 18px;
+    width: 320px;
+    border-radius: 25px;
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.35);
+    animation: fadeIn .4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.dark {
+    background: #330033;
+    color: white;
+}
+.dark .card { background: #4b004b; color: white; }
+.dark button { background:#b30059; }
+.dark button:hover { background:#ff4da6; }
